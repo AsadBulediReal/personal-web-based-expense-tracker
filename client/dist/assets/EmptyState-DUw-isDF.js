@@ -1,0 +1,1 @@
+import{j as e}from"./index-DUQe9l07.js";function a({title:t,body:s}){return e.jsxs("div",{className:"rounded border border-dashed border-slate-300 bg-white p-8 text-center",children:[e.jsx("p",{className:"font-semibold",children:t}),e.jsx("p",{className:"mt-1 text-sm text-slate-500",children:s})]})}export{a as E};
